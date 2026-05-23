@@ -1,0 +1,180 @@
+{
+  "kpis": {
+    "totalTickets": {
+      "label": "Total Tickets",
+      "value": 247,
+      "change": 12,
+      "changeType": "increase"
+    },
+    "openTickets": {
+      "label": "Open Tickets",
+      "value": 38,
+      "change": 5,
+      "changeType": "decrease"
+    },
+    "resolvedToday": {
+      "label": "Resolved Today",
+      "value": 14,
+      "change": 3,
+      "changeType": "increase"
+    },
+    "slaBreached": {
+      "label": "SLA Breached",
+      "value": 6,
+      "change": 2,
+      "changeType": "increase"
+    },
+    "avgResolutionTime": {
+      "label": "Avg Resolution Time",
+      "value": 4.2,
+      "change": 0.8,
+      "changeType": "decrease",
+      "unit": "hrs"
+    },
+    "customerSatisfaction": {
+      "label": "CSAT Score",
+      "value": 4.3,
+      "change": 0.2,
+      "changeType": "increase",
+      "unit": "/5"
+    }
+  },
+  "ticketTrend": [
+    { "date": "May 15", "sr": 12, "cr": 3, "in": 2, "resolved": 10 },
+    { "date": "May 16", "sr": 18, "cr": 5, "in": 1, "resolved": 15 },
+    { "date": "May 17", "sr": 22, "cr": 4, "in": 3, "resolved": 18 },
+    { "date": "May 18", "sr": 15, "cr": 2, "in": 1, "resolved": 14 },
+    { "date": "May 19", "sr": 20, "cr": 6, "in": 2, "resolved": 16 },
+    { "date": "May 20", "sr": 25, "cr": 3, "in": 4, "resolved": 20 },
+    { "date": "May 21", "sr": 19, "cr": 4, "in": 3, "resolved": 14 }
+  ],
+  "categoryDistribution": [
+    { "category": "Hardware Issues", "count": 68, "percentage": 27.5, "color": "#3b82f6" },
+    { "category": "Software Issues", "count": 55, "percentage": 22.3, "color": "#10b981" },
+    { "category": "Network Issues", "count": 42, "percentage": 17.0, "color": "#f59e0b" },
+    { "category": "Account & Access", "count": 35, "percentage": 14.2, "color": "#ef4444" },
+    { "category": "Email Issues", "count": 22, "percentage": 8.9, "color": "#8b5cf6" },
+    { "category": "Cloud & Infra", "count": 15, "percentage": 6.1, "color": "#06b6d4" },
+    { "category": "Other", "count": 10, "percentage": 4.0, "color": "#6b7280" }
+  ],
+  "statusDistribution": [
+    { "status": "New", "count": 8, "color": "#6b7280" },
+    { "status": "Assigned", "count": 12, "color": "#3b82f6" },
+    { "status": "In Progress", "count": 18, "color": "#f59e0b" },
+    { "status": "Pending", "count": 7, "color": "#8b5cf6" },
+    { "status": "Rejected", "count": 3, "color": "#ef4444" },
+    { "status": "Resolved", "count": 156, "color": "#10b981" },
+    { "status": "Closed", "count": 43, "color": "#059669" }
+  ],
+  "priorityDistribution": [
+    { "priority": "Critical", "count": 12, "color": "#7f1d1d" },
+    { "priority": "High", "count": 45, "color": "#ef4444" },
+    { "priority": "Medium", "count": 118, "color": "#f59e0b" },
+    { "priority": "Low", "count": 72, "color": "#22c55e" }
+  ],
+  "engineerWorkload": [
+    {
+      "id": "adm-001",
+      "name": "Sarah Mitchell",
+      "assigned": 12,
+      "resolved": 45,
+      "breached": 2,
+      "avgResolutionHours": 3.2
+    },
+    {
+      "id": "adm-002",
+      "name": "James O'Brien",
+      "assigned": 8,
+      "resolved": 38,
+      "breached": 1,
+      "avgResolutionHours": 2.8
+    },
+    {
+      "id": "adm-003",
+      "name": "Priya Sharma",
+      "assigned": 15,
+      "resolved": 52,
+      "breached": 3,
+      "avgResolutionHours": 4.1
+    },
+    {
+      "id": "adm-004",
+      "name": "Tom Wilson",
+      "assigned": 6,
+      "resolved": 29,
+      "breached": 0,
+      "avgResolutionHours": 5.6
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "act-001",
+      "type": "created",
+      "ticketId": "tk-in-003",
+      "ticketNumber": "IN-503",
+      "description": "Critical security incident created - Ransomware detected",
+      "actor": "Sarah Mitchell",
+      "timestamp": "2025-05-21T11:30:00Z"
+    },
+    {
+      "id": "act-002",
+      "type": "assigned",
+      "ticketId": "tk-sr-005",
+      "ticketNumber": "SR-1005",
+      "description": "New employee laptop setup assigned to Sarah Mitchell",
+      "actor": "Sarah Mitchell",
+      "timestamp": "2025-05-21T13:05:00Z"
+    },
+    {
+      "id": "act-003",
+      "type": "resolved",
+      "ticketId": "tk-sr-004",
+      "ticketNumber": "SR-1004",
+      "description": "Password reset ticket resolved",
+      "actor": "Sarah Mitchell",
+      "timestamp": "2025-05-21T09:10:00Z"
+    },
+    {
+      "id": "act-004",
+      "type": "breached",
+      "ticketId": "tk-in-001",
+      "ticketNumber": "IN-501",
+      "description": "SLA breached - Email service outage still unresolved",
+      "actor": "System",
+      "timestamp": "2025-05-21T10:05:00Z"
+    },
+    {
+      "id": "act-005",
+      "type": "commented",
+      "ticketId": "tk-sr-001",
+      "ticketNumber": "SR-1001",
+      "description": "Comment added to laptop battery issue",
+      "actor": "James O'Brien",
+      "timestamp": "2025-05-21T14:30:00Z"
+    },
+    {
+      "id": "act-006",
+      "type": "created",
+      "ticketId": "tk-sr-006",
+      "ticketNumber": "SR-1006",
+      "description": "Monitor flickering issue reported",
+      "actor": "Carol Chen",
+      "timestamp": "2025-05-21T09:30:00Z"
+    },
+    {
+      "id": "act-007",
+      "type": "updated",
+      "ticketId": "tk-cr-002",
+      "ticketNumber": "CR-102",
+      "description": "Network switch refresh CR updated with cost estimates",
+      "actor": "Tom Wilson",
+      "timestamp": "2025-05-20T16:00:00Z"
+    }
+  ],
+  "slaBreachByPriority": [
+    { "priority": "Critical", "breached": 2, "total": 12 },
+    { "priority": "High", "breached": 3, "total": 45 },
+    { "priority": "Medium", "breached": 1, "total": 118 },
+    { "priority": "Low", "breached": 0, "total": 72 }
+  ]
+}

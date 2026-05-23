@@ -1,0 +1,54 @@
+{
+  "categories": [
+    {
+      "id": "cat-001",
+      "name": "Hardware Issues",
+      "subcategories": ["Laptop", "Desktop", "Printer", "Monitor", "Keyboard / Mouse", "Docking Station", "Mobile Device", "Other Hardware"]
+    },
+    {
+      "id": "cat-002",
+      "name": "Software Issues",
+      "subcategories": ["Software Installation", "License Management", "Application Error", "OS Issues", "Updates & Patches", "Configuration", "Other Software"]
+    },
+    {
+      "id": "cat-003",
+      "name": "Network Issues",
+      "subcategories": ["WiFi Connectivity", "VPN Access", "Internet Outage", "Slow Network", "Network Drive", "Firewall", "Other Network"]
+    },
+    {
+      "id": "cat-004",
+      "name": "Email Issues",
+      "subcategories": ["Outlook / Mail Client", "Email Access", "Spam / Phishing", "Calendar Sync", "Distribution List", "Other Email"]
+    },
+    {
+      "id": "cat-005",
+      "name": "Account & Access Management",
+      "subcategories": ["Password Reset", "Permission Request", "New User Onboarding", "Account Lockout", "MFA Setup", "Role Change", "Offboarding"]
+    },
+    {
+      "id": "cat-006",
+      "name": "Cloud & Infrastructure",
+      "subcategories": ["Server Issue", "Backup & Recovery", "Cloud Storage", "Virtual Machine", "Database Issue", "Hosting", "Other Infrastructure"]
+    },
+    {
+      "id": "cat-007",
+      "name": "Security",
+      "subcategories": ["Virus / Malware", "Data Breach", "Security Audit", "Certificate Issue", "Vulnerability", "Compliance"]
+    },
+    {
+      "id": "cat-008",
+      "name": "Telephony & Video",
+      "subcategories": ["IP Phone", "Video Conferencing", "Teams / Zoom", "Conference Room AV", "Mobile Plan"]
+    },
+    {
+      "id": "cat-009",
+      "name": "Service Request",
+      "subcategories": ["New Equipment Request", "Software License Request", "Access Request", "Data Request", "Report Request"]
+    },
+    {
+      "id": "cat-010",
+      "name": "Other",
+      "subcategories": ["General Inquiry", "IT Consultation", "Training Request", "Project Support", "Miscellaneous"]
+    }
+  ]
+}
